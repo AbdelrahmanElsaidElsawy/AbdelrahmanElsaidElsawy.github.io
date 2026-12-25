@@ -52,14 +52,14 @@ GitHub Pages (workflow: `.github/workflows/sync-cv.yml`).
 | --- | --- |
 | English designed | <https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_CV.pdf> |
 | English ATS | <https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_CV_ATS.pdf> |
-| German designed | <https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_CV_DE.pdf> |
-| German ATS | <https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_CV_DE_ATS.pdf> |
-| French designed | <https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_CV_FR.pdf> |
-| French ATS | <https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_CV_FR_ATS.pdf> |
-| Turkish designed | <https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_CV_TR.pdf> |
-| Turkish ATS | <https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_CV_TR_ATS.pdf> |
-| Arabic designed | <https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_CV_AR.pdf> |
-| Arabic ATS | <https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_CV_AR_ATS.pdf> |
+| German designed | <https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_Lebenslauf.pdf> |
+| German ATS | <https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_Lebenslauf_ATS.pdf> |
+| French designed | <https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_Curriculum_Vitae.pdf> |
+| French ATS | <https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_Curriculum_Vitae_ATS.pdf> |
+| Turkish designed | <https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_%C3%96zge%C3%A7mi%C5%9F.pdf> |
+| Turkish ATS | <https://abdelrahmanelsaidelsawy.github.io/cv/Abdelrahman_Elsaid_Elsawy_%C3%96zge%C3%A7mi%C5%9F_ATS.pdf> |
+| Arabic designed | <https://abdelrahmanelsaidelsawy.github.io/cv/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%A7%D9%84%D8%B3%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%B5%D8%A7%D9%88%D9%8A_%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%B0%D8%A7%D8%AA%D9%8A%D8%A9.pdf> |
+| Arabic ATS | <https://abdelrahmanelsaidelsawy.github.io/cv/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86_%D8%A7%D9%84%D8%B3%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%B5%D8%A7%D9%88%D9%8A_%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%B0%D8%A7%D8%AA%D9%8A%D8%A9_ATS.pdf> |
 
 Use the **ATS** PDF for Workday/Greenhouse/Lever and other automated portals.
 Use the **designed** PDF when sending directly to a recruiter or hiring manager.
